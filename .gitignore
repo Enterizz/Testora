@@ -1,0 +1,26 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Build output
+/build/
+/dist/
+*.egg-info/
+
+# Local settings and private keys
+.env
+.env.*
+!.env.example
+*private*.pem
+*.key
+
+# Local exam data and logs
+*.tgxexam
+*.sqlite
+*.sqlite3
+*.log
